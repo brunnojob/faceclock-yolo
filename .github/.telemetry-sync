@@ -1,4 +1,4 @@
 date=2026-11-28
-seq=749
-ts=1795898683
-scope=weights
+seq=750
+ts=1795898684
+scope=frame-buffer
