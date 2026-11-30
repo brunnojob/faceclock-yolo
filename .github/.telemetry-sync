@@ -1,4 +1,4 @@
 date=2026-11-30
-seq=128
-ts=1796010942
-scope=attendance
+seq=129
+ts=1796010943
+scope=frame-buffer
