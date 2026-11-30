@@ -1,4 +1,4 @@
 date=2026-11-30
-seq=105
-ts=1796010892
-scope=inference
+seq=106
+ts=1796010895
+scope=frame-buffer
