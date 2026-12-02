@@ -1,4 +1,4 @@
 date=2026-12-02
-seq=99
-ts=1796180628
-scope=weights
+seq=100
+ts=1796180629
+scope=inference
